@@ -1,10 +1,10 @@
 <!-- ╭──────────────────────────────────────────────────────────────╮ -->
-<!-- │  kyuuriq · github profile  ·  embedded, systems & research    │ -->
+<!-- │  kyuuriq · github profile  ·  embedded, systems & web         │ -->
 <!-- ╰──────────────────────────────────────────────────────────────╯ -->
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="kyuuriq — 15 y.o. developer working on embedded, systems, research and web"/>
+<img src="assets/hero.svg" width="100%" alt="kyuuriq — 15 y.o. developer working on embedded, systems and web"/>
 
 <br/>
 
@@ -24,8 +24,8 @@ kyuuriq@night ~ % cat about.txt
 > hardware: firmware that talks to the real world, small tools that stay out of
 > the way, and web interfaces that make both controllable.
 >
-> When I'm not wiring something up, I'm digging into kernel and firmware
-> internals or tuning my Arch + niri desktop.
+> When I'm not wiring something up, I'm writing small Rust tools or tuning
+> my Arch + niri desktop.
 >
 > Most of my work starts as *“what if this little board could…?”* — and ends as
 > a repository with an honest README.
@@ -33,7 +33,7 @@ kyuuriq@night ~ % cat about.txt
 <table>
 <tr>
 <td width="33%" align="center"><b>🔌 EMBEDDED</b><br/><sub>ESP32 · Arduino · C++ · PWM · MQTT · OTA</sub></td>
-<td width="33%" align="center"><b>⚙️ SYSTEMS & RESEARCH</b><br/><sub>Rust · C · Linux · ARM64 kernels · IPSW</sub></td>
+<td width="33%" align="center"><b>⚙️ SYSTEMS</b><br/><sub>Rust · C · Linux · CLI tooling</sub></td>
 <td width="33%" align="center"><b>🌐 WEB</b><br/><sub>React · TypeScript · Material You</sub></td>
 </tr>
 </table>
@@ -109,7 +109,6 @@ audits, Unity export inventory and PlayMaker FSM summaries. Research stage —
 
 - 🔭 maintaining **KQ ESP** — local-first ESP32 firmware with a browser flasher
 - 🧪 digging through Unity and PlayMaker internals in **msc-ios-port**
-- 🧬 exploring ARM64 kernel and iOS firmware internals
 - 🦀 building small Rust tools and keeping my Arch + niri rice alive
 
 <img src="assets/divider.svg" width="100%" alt=""/>
