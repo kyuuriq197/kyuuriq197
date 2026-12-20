@@ -1,10 +1,10 @@
 <!-- ╭──────────────────────────────────────────────────────────────╮ -->
-<!-- │  kyuuriq · github profile  ·  embedded, systems & web         │ -->
+<!-- │  kyuuriq · github profile  ·  embedded, systems & research    │ -->
 <!-- ╰──────────────────────────────────────────────────────────────╯ -->
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="kyuuriq — 15 y.o. developer working on embedded, systems and web"/>
+<img src="assets/hero.svg" width="100%" alt="kyuuriq — 15 y.o. developer working on embedded, systems, research and web"/>
 
 <br/>
 
@@ -24,13 +24,16 @@ kyuuriq@night ~ % cat about.txt
 > hardware: firmware that talks to the real world, small tools that stay out of
 > the way, and web interfaces that make both controllable.
 >
+> When I'm not wiring something up, I'm digging into kernel and firmware
+> internals or tuning my Arch + niri desktop.
+>
 > Most of my work starts as *“what if this little board could…?”* — and ends as
 > a repository with an honest README.
 
 <table>
 <tr>
-<td width="33%" align="center"><b>🔌 EMBEDDED</b><br/><sub>ESP32 · Arduino · C++ · PWM · OTA</sub></td>
-<td width="33%" align="center"><b>⚙️ SYSTEMS</b><br/><sub>Rust · Python · C · Linux · tooling</sub></td>
+<td width="33%" align="center"><b>🔌 EMBEDDED</b><br/><sub>ESP32 · Arduino · C++ · PWM · MQTT · OTA</sub></td>
+<td width="33%" align="center"><b>⚙️ SYSTEMS & RESEARCH</b><br/><sub>Rust · C · Linux · ARM64 kernels · IPSW</sub></td>
 <td width="33%" align="center"><b>🌐 WEB</b><br/><sub>React · TypeScript · Material You</sub></td>
 </tr>
 </table>
@@ -44,10 +47,11 @@ kyuuriq@night ~ % cat about.txt
 <td width="50%" valign="top">
 
 ### 🔌 [KQ ESP](https://github.com/kyuuriq197/kyuuriq-esp32)
-<img src="https://img.shields.io/github/stars/kyuuriq197/kyuuriq-esp32?style=flat-square&color=65d6a6&labelColor=0b0f15&label=stars"/> <img src="https://img.shields.io/badge/v0.6.0-6ea8fe?style=flat-square&labelColor=0b0f15&label=release"/> <img src="https://img.shields.io/badge/MIT-c9d1d9?style=flat-square&labelColor=0b0f15&label=license"/>
+<img src="https://img.shields.io/github/stars/kyuuriq197/kyuuriq-esp32?style=flat-square&color=65d6a6&labelColor=0b0f15&label=stars"/> <img src="https://img.shields.io/github/v/release/kyuuriq197/kyuuriq-esp32?style=flat-square&color=6ea8fe&labelColor=0b0f15&label=release"/> <img src="https://img.shields.io/badge/MIT-c9d1d9?style=flat-square&labelColor=0b0f15&label=license"/>
 
-Local-first firmware for the **ESP32-WROOM-32**: Wi-Fi + web UI, 4-channel PWM,
-six LED modes, MQTT, BLE, IR, serial console and OTA. No cloud in the loop.
+Local-first firmware for the **ESP32-WROOM-32**: Wi-Fi + web UI, Improv setup,
+four PWM-driven LEDs with six modes, MQTT remote control, BLE/IR modules,
+serial console, OTA and a browser-based USB flasher.
 
 <a href="https://github.com/kyuuriq197/kyuuriq-esp32"><img src="https://img.shields.io/badge/▶_source-kyuuriq--esp32-65d6a6?style=for-the-badge&labelColor=0b0f15"/></a>
 
@@ -98,14 +102,15 @@ audits, Unity export inventory and PlayMaker FSM summaries. Research stage —
 <table>
 <tr><th align="left">PROJECT</th><th align="left">WHAT IT IS</th></tr>
 <tr><td><a href="https://github.com/Vibecode-organization/holy-videcode-project"><b>Holy Vibecode</b></a></td><td>Open catalog of vibecoder projects from around the world — I'm one of the contributors.</td></tr>
-<tr><td><a href="https://github.com/kyuuriq197/my-rice-"><b>my-rice</b></a></td><td>My KDE Plasma setup, because dotfiles deserve a screenshot too.</td></tr>
+<tr><td><a href="https://github.com/kyuuriq197/my-rice-"><b>my-rice</b></a></td><td>Arch Linux rice on <b>niri</b> (Wayland): warm cream palette, Ghostty + fish, Iosevka, btop and cava.</td></tr>
 </table>
 
 ### 📡 Currently
 
-- 🔭 pushing **KQ ESP** past v0.6 — cleaner modules, steadier OTA
+- 🔭 maintaining **KQ ESP** — local-first ESP32 firmware with a browser flasher
 - 🧪 digging through Unity and PlayMaker internals in **msc-ios-port**
-- 🦀 writing more Rust, one small tool at a time
+- 🧬 exploring ARM64 kernel and iOS firmware internals
+- 🦀 building small Rust tools and keeping my Arch + niri rice alive
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 

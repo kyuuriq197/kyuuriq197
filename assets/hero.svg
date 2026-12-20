@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="kyuuriq — 15 y.o. developer, embedded, systems and web">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="kyuuriq — 15 y.o. developer, embedded, systems, research and web">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#05070a"/>
@@ -157,7 +157,7 @@
   <text x="68" y="190" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-3" fill="#6ea8fe" opacity="0.3" filter="url(#soft)">kyuuriq</text>
   <text x="68" y="190" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-3" fill="url(#name)">kyuuriq</text>
 
-  <text x="72" y="228" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#9fadc2">15 y.o. developer · embedded · systems · web</text>
+  <text x="72" y="228" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#9fadc2">15 y.o. developer · embedded · systems · research · web</text>
 
   <text x="72" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c9d1d9"><tspan fill="#65d6a6">&gt;</tspan> building things that blink, compute and ship.</text>
 
