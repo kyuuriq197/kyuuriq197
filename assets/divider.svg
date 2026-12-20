@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="14" x2="1280" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#223047" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#223047"/>
+      <stop offset="0.5" stop-color="#2d4059"/>
+      <stop offset="0.82" stop-color="#223047"/>
+      <stop offset="1" stop-color="#223047" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#65d6a6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#65d6a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="13" width="1280" height="1" fill="url(#line)"/>
+
+  <g stroke="#223047" stroke-width="1">
+    <line x1="320" y1="9" x2="320" y2="18"/>
+    <line x1="960" y1="9" x2="960" y2="18"/>
+  </g>
+
+  <circle cx="640" cy="13.5" r="12" fill="url(#glow)"/>
+  <rect x="635" y="8.5" width="10" height="10" rx="1.5" transform="rotate(45 640 13.5)" fill="#0b0f15" stroke="#65d6a6" stroke-width="1.5"/>
+  <circle cx="640" cy="13.5" r="1.6" fill="#65d6a6"/>
+
+  <circle cx="320" cy="13.5" r="1.4" fill="#2d4059"/>
+  <circle cx="960" cy="13.5" r="1.4" fill="#2d4059"/>
+</svg>
