@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="kyuuriq — 15 y.o. developer, embedded, systems and web">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="kyuuriq — developer, embedded, systems and web">
   <!--
     Banner photo: "Charlotte Pass 2005 at night.JPG" by Sirrob01 (CC0 1.0, own work),
     via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Charlotte_Pass_2005_at_night.JPG
@@ -71,8 +71,8 @@
   <text x="68" y="195" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-3" fill="#02050b" opacity="0.78" filter="url(#glow)">kyuuriq</text>
   <text x="68" y="190" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-3" fill="url(#name)">kyuuriq</text>
 
-  <text x="72" y="229" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#02050b" opacity="0.85" filter="url(#shadow)">15 y.o. developer · embedded · systems · web</text>
-  <text x="72" y="228" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#bccadf">15 y.o. developer · embedded · systems · web</text>
+  <text x="72" y="229" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#02050b" opacity="0.85" filter="url(#shadow)">developer · embedded · systems · web</text>
+  <text x="72" y="228" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#bccadf">developer · embedded · systems · web</text>
 
   <text x="72" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#02050b" opacity="0.85" filter="url(#shadow)">&gt; building things that blink, compute and ship.</text>
   <text x="72" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#d7dfea"><tspan fill="#65d6a6">&gt;</tspan> building things that blink, compute and ship.</text>

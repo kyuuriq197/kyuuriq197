@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="kyuuriq — 15 y.o. developer working on embedded, systems and web"/>
+<img src="assets/hero.svg" width="100%" alt="kyuuriq — developer working on embedded, systems and web"/>
 
 <br/>
 
@@ -20,7 +20,7 @@
 kyuuriq@night ~ % cat about.txt
 ```
 
-> I'm **kq**, a 15-year-old developer. I like the layer where software meets
+> I'm **kq**, a developer. I like the layer where software meets
 > hardware: firmware that talks to the real world, small tools that stay out of
 > the way, and web interfaces that make both controllable.
 >
@@ -59,7 +59,7 @@ serial console, OTA and a browser-based USB flasher.
 <td width="50%" valign="top">
 
 ### 🌐 [kq-site](https://kyuuriq197.github.io/kq-site/)
-<img src="https://img.shields.io/github/stars/kyuuriq197/kq-site?style=flat-square&color=65d6a6&labelColor=0b0f15&label=stars"/> <img src="https://img.shields.io/badge/React_19-6ea8fe?style=flat-square&labelColor=0b0f15&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Material_3-ffd28a?style=flat-square&labelColor=0b0f15"/>
+<img src="https://img.shields.io/badge/React_19-6ea8fe?style=flat-square&labelColor=0b0f15&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Material_3-ffd28a?style=flat-square&labelColor=0b0f15"/>
 
 Personal portfolio built with **React 19 + Vite + TypeScript** — a Pixel-flavoured
 Material 3 Expressive UI on top of Material Web, with light and dark themes.
@@ -127,19 +127,6 @@ audits, Unity export inventory and PlayMaker FSM summaries. Research stage —
   <img src="https://img.shields.io/badge/Linux-fcc624?style=for-the-badge&logo=linux&logoColor=0b0f15&labelColor=0b0f15"/>
   <img src="https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0b0f15"/>
 </p>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## 📊 Telemetry
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kyuuriq197&show_icons=true&hide_border=true&bg_color=0b0f15&title_color=65d6a6&icon_color=6ea8fe&text_color=c9d1d9&ring_color=65d6a6&disable_animations=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=kyuuriq197&layout=compact&hide_border=true&bg_color=0b0f15&title_color=65d6a6&text_color=c9d1d9&langs_count=8&disable_animations=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=kyuuriq197&hide_border=true&background=0b0f15&stroke=223047&ring=65d6a6&fire=6ea8fe&currStreakLabel=65d6a6&sideLabels=c9d1d9&dates=6b7280&currStreakNum=e6edf7&sideNums=e6edf7&disable_animations=true" alt="GitHub streak"/>
-
-</div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
